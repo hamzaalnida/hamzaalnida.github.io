@@ -109,3 +109,7 @@ footer {
 
 .form-wrap { margin: 1rem 0; }
 .form-embed { width: 100%; border: 1px solid var(--line); }
+
+.lang-switch { margin: 0 0 0.5rem; font-size: 0.95rem; }
+.lang-switch a { color: var(--accent); }
+.lang-switch span[aria-current="true"] { font-weight: bold; }
