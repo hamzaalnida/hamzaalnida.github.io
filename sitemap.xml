@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://hamzaalnida.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hamzaalnida.github.io/" />
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://hamzaalnida.github.io/tr/" />
+  </url>
+  <url>
+    <loc>https://hamzaalnida.github.io/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hamzaalnida.github.io/about.html" />
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://hamzaalnida.github.io/tr/about.html" />
+  </url>
+  <url>
+    <loc>https://hamzaalnida.github.io/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hamzaalnida.github.io/contact.html" />
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://hamzaalnida.github.io/tr/contact.html" />
+  </url>
+  <url>
+    <loc>https://hamzaalnida.github.io/recitations.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hamzaalnida.github.io/recitations.html" />
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://hamzaalnida.github.io/tr/recitations.html" />
+  </url>
+  <url>
+    <loc>https://hamzaalnida.github.io/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hamzaalnida.github.io/" />
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://hamzaalnida.github.io/tr/" />
+  </url>
+  <url>
+    <loc>https://hamzaalnida.github.io/tr/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hamzaalnida.github.io/about.html" />
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://hamzaalnida.github.io/tr/about.html" />
+  </url>
+  <url>
+    <loc>https://hamzaalnida.github.io/tr/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hamzaalnida.github.io/contact.html" />
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://hamzaalnida.github.io/tr/contact.html" />
+  </url>
+  <url>
+    <loc>https://hamzaalnida.github.io/tr/recitations.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hamzaalnida.github.io/recitations.html" />
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://hamzaalnida.github.io/tr/recitations.html" />
+  </url>
+</urlset>
